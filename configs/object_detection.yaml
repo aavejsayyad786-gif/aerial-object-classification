@@ -1,0 +1,10 @@
+# Update the path and names to match the actual dataset and annotation class IDs.
+path: ../data/object_detection_Dataset
+train: images/train
+val: images/val
+test: images/test
+
+# Confirm this mapping against your .txt labels before training.
+names:
+  0: bird
+  1: drone
